@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local decision knowledge-base contents
+.decision-kb/
+decisions/
+knowledge-base/.decision-kb/
+knowledge-base/decisions/
+
+# Local temporary files
+*.tmp

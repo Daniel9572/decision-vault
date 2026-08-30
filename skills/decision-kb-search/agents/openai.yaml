@@ -1,0 +1,6 @@
+interface:
+  display_name: "检索决策知识库"
+  short_description: "稀疏检索优先，弱命中时自动升级混合语义检索，并按需展开原文"
+  default_prompt: "使用 $decision-kb-search 查找与这个问题相关的历史决策。"
+policy:
+  allow_implicit_invocation: false

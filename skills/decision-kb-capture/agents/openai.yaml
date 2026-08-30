@@ -1,0 +1,6 @@
+interface:
+  display_name: "整理并保存决策"
+  short_description: "把原始决策整理成结构化记录，经用户明确确认后再写入知识库"
+  default_prompt: "使用 $decision-kb-capture 整理这项决策，等我确认后再保存。"
+policy:
+  allow_implicit_invocation: false

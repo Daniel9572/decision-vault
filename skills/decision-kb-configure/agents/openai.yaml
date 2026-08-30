@@ -1,0 +1,6 @@
+interface:
+  display_name: "绑定决策知识库"
+  short_description: "首次绑定、查看或安全更改决策知识库的本地存储路径与状态"
+  default_prompt: "使用 $decision-kb-configure 绑定或更改我的决策知识库路径。"
+policy:
+  allow_implicit_invocation: false
